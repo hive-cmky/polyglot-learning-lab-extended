@@ -1,0 +1,25 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.polyglot'
+version = '1.0.0'
+description = 'Polyglot Learning Lab - Java Module'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Add your dependencies here
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.withType(JavaCompile) {
+    options.release = 21
+}
