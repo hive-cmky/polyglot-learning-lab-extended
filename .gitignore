@@ -1,0 +1,66 @@
+# Compiled / binary files
+*.out
+*.o
+*.exe
+*.class
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Dart
+.packages
+.dart_tool/
+pubspec.lock
+
+# Go
+bin/
+
+# Ruby
+*.gem
+.bundle/
+Gemfile.lock
+
+# Rust
+target/
+Cargo.lock
+
+# Kotlin
+/build
+.gradle/
+
+# Swift
+.build/
+.swiftpm/
+
+# Java
+*.jar
+
+# SQL
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+*.iml
+
+# Build artifacts
+build/
